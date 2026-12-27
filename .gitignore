@@ -1,0 +1,33 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+.claude/
+.vscode/
+
+# Build outputs & Keil artifacts
+Objects/
+Listings/
+*.uvguix.*
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.crf
+*.dep
+*.build_log.htm
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Temp / working dirs
+tmp/
+_docx_*/
+_course_report_work/
+MobaXterm*/
+*.env
